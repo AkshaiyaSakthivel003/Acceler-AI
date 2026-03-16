@@ -1,0 +1,25 @@
+PowerShell 7.5.4
+Loading personal and system profiles took 504ms.
+
+Administrator in C:\Akshaiya_Sakthivel
+❯ cd other/
+
+Administrator in C:\Akshaiya_Sakthivel\OTHER
+❯ cd acceler-AI-master
+
+Administrator in Akshaiya_Sakthivel\OTHER\Acceler-AI-master
+❯ gh auth login
+? Where do you use GitHub? GitHub.com
+? What is your preferred protocol for Git operations on this host? HTTPS
+? Authenticate Git with your GitHub credentials? Yes
+? How would you like to authenticate GitHub CLI? Login with a web browser
+
+! First copy your one-time code: 2F9F-01B8
+Press Enter to open https://github.com/login/device in your browser...
+✓ Authentication complete.
+- gh config set -h github.com git_protocol https
+✓ Configured git protocol
+✓ Logged in as AkshaiyaSakthivel003
+
+Administrator in Akshaiya_Sakthivel\OTHER\Acceler-AI-master took 2m53s
+❯
